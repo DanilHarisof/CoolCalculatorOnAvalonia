@@ -1,0 +1,29 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		MaxHeight="260" MaxWidth="250" Background="DarkSlateGray"
+		x:Class="Practica18_19.MainWindow"
+		Title="Practica18_19">
+	<StackPanel Orientation="Vertical">
+		<Label BorderBrush="Black" BorderThickness="1" Margin="5 5 5 5" Height="30" Background="Gray" Foreground="White" Name="Output"></Label>
+		<Grid ColumnDefinitions="80*, 20*">
+			<GroupBox Margin="5 0">
+				<StackPanel Name="Number_buttons"></StackPanel>
+			</GroupBox>
+			<StackPanel Orientation="Vertical" Grid.Column="1">
+				<Button Click="Button_ClickSpecial">+</Button>
+				<Button Click="Button_ClickSpecial">-</Button>
+				<Button Click="Button_ClickSpecial">*</Button>
+				<Button Click="Button_ClickSpecial">/</Button>
+			</StackPanel>
+		</Grid>
+		<StackPanel Orientation="Horizontal">
+			<Button Background="LightSkyBlue" Name="Drob" Click="Button_ClickSpecial">,</Button>
+			<Button Background="LightBlue" Name="Delete" Click="Delete_Click">←</Button>
+			<Button Background="YellowGreen" Name="Equel" Click="Equel_Click">=</Button>
+			<Button Background="Red" Name="Clear" Click="Clear_Click">C</Button>
+		</StackPanel>
+	</StackPanel>
+</Window>
